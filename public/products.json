@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Rose Bouquet Shoulder Bag",
+    "category": "shoulder-bags",
+    "price": 34.99,
+    "brand": "Handmade",
+    "rating": 4.7,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMS54989y5hdEJEcrBupkS-b2pNFTj2eeu8KceAlvMlw&s=10",
+    "localImage": "/images/rose-bouquet-bag.png",
+    "description": "Soft cream shoulder bag crocheted by hand and decorated with a bouquet of red crochet roses."
+  },
+  {
+    "id": 2,
+    "title": "Blue Bow Handbag",
+    "category": "handbags",
+    "price": 36.4,
+    "brand": "Handmade",
+    "rating": 4.5,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGqFUqz4GZqymYMx883AXc7T3ioWqVgI6Ov0RZUnuxmQ&s=10",
+    "localImage": "/images/blue-bow-handbag.png",
+    "description": "Cream crochet handbag with short handles and a soft blue bow on the front. Light and easy to carry."
+  },
+  {
+    "id": 3,
+    "title": "Boho Fringe Crossbody Bag",
+    "category": "shoulder-bags",
+    "price": 31.75,
+    "brand": "Handmade",
+    "rating": 4.2,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR89FCSfjdIz8oOvXrgsWHdKl3bAH4ioDMYop4k9hjyTg&s=10",
+    "localImage": "/images/boho-fringe-bag.png",
+    "description": "Natural-colour boho bag with a braided strap and long fringe at the bottom. Great for festivals and relaxed days."
+  },
+  {
+    "id": 4,
+    "title": "Pink Bobble Chain Bag",
+    "category": "shoulder-bags",
+    "price": 44.99,
+    "brand": "Handmade",
+    "rating": 4.8,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgHiBU2d7UIE0N9wgHyPAgEKTa7eilfn5fvjZABOGjSw&s=10",
+    "localImage": "/images/pink-bobble-bag.png",
+    "description": "Pink bobble-stitch bag with a gold clasp and a shiny chain strap. A small bag with a big look."
+  },
+  {
+    "id": 5,
+    "title": "Black Market Tote",
+    "category": "tote-bags",
+    "price": 29.99,
+    "brand": "Handmade",
+    "rating": 4.6,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO8c3LoSfccfZM1rMahjiCD3BtBk3pCmQ2nIRJT1nUZQ&s=10",
+    "localImage": "/images/black-market-tote.png",
+    "description": "Roomy black tote crocheted in sturdy cotton cord with two strong handles. Perfect for the market or the library."
+  },
+  {
+    "id": 6,
+    "title": "Coral Granny Square Hobo Bag",
+    "category": "hobo-bags",
+    "price": 39.0,
+    "brand": "Handmade",
+    "rating": 4.8,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuzGrdLAUF7GH4kk3Kw0n8VrH1Et_rhu_lXNOjbqLjMA&s=10",
+    "localImage": "/images/coral-granny-hobo.png",
+    "description": "Colourful coral and teal granny-square hobo bag with a golden buckle and a soft shoulder strap."
+  },
+  {
+    "id": 7,
+    "title": "Crimson Rose Mini Bag",
+    "category": "handbags",
+    "price": 28.9,
+    "brand": "Handmade",
+    "rating": 4.4,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1tkBHt7yLMwqETLYvmE76wF5Q3YyciYojSG5SFrkfTA&s=10",
+    "localImage": "/images/crimson-rose-mini.png",
+    "description": "Deep red rose-shaped mini bag with chain handles. A small bag with a big look."
+  },
+  {
+    "id": 8,
+    "title": "Pastel Flower Hobo Bag",
+    "category": "hobo-bags",
+    "price": 32.25,
+    "brand": "Handmade",
+    "rating": 4.5,
+    "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT6EgjenXEdxRPC6KyywMIKE6A9fkRkgOVkt6yEl8C-g&s=10",
+    "localImage": "/images/pastel-flower-hobo.png",
+    "description": "Soft pink, cream and lilac open-stitch hobo bag decorated with a red crochet flower."
+  }
+]
